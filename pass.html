@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        *{
+          margin: 0;
+          padding: 0;  
+          box-sizing: border-box;
+        }
+     body{
+        background-color: rgba(214, 171, 117, 0.849);
+        width: 100%;
+     }
+     .container{
+        position: absolute;
+        top: 25%;
+        left: 35%;
+        display: flex;
+        box-shadow: -1px 4px 28px 0px rgba(214, 171, 117, 0.849);
+     }
+        .myemail label{
+            display: block;
+            font-size: 20px;
+            color: rgb(14, 14, 20);
+            padding-left: 20px;
+            margin-top: 40px;
+             
+        }
+        .myemail h1{
+            font-size: 30px;
+            font-family: sans-serif;
+            font-weight: 800;
+            color: white;
+            padding-left: 40px;
+            margin-top: 80px;
+        
+        }
+        .myemail input{
+            width: 300px;
+            height: 50px;
+            border-radius: 10px;
+            border: none;
+            margin-bottom: 20px;    
+            margin-left: 20px; 
+        }
+        .mypass label{
+            display: block;
+            font-size: 20px;
+            color: rgb(14, 14, 20);
+            padding-left: 20px;
+        }
+        .mypass input{
+            width: 300px;
+            height: 50px;
+            border-radius: 10px;
+            border: none;
+            margin-left: 20px;   
+            margin-bottom: 7px; 
+        }
+        .compass label{
+            display: block;
+            font-size: 20px;
+            color: rgb(14, 14, 20);
+            padding-left: 20px;
+        }
+        .compass input{
+            width: 300px;
+            height: 50px;
+            border-radius: 10px;
+            border: none;
+            margin-left: 20px;   
+            margin-bottom: 7px; 
+        }
+        .mysub input{
+            width: 300px;
+            height: 50px;
+            border-radius: 10px;
+            border: none;
+            margin-bottom: 80px; 
+            margin-left: 20px; 
+            background: blue;
+            color: white;
+            font-size: 15px;
+            font-weight: 800;
+            font-family: sans-serif;
+            letter-spacing: 2px;
+            margin-top: 10px;
+            cursor: pointer;
+        }
+        
+        
+    </style>
+</head>
+<body>
+    
+    <div class="container"> 
+    <img style="width: 400px;" src="./image/pexels-teddy-yang-2531582.jpg">
+             
+    <form action="#">
+    <div class="myemail">
+        <h1>LOGIN FORM</h1>
+        <label for="email">Email</label>
+<input type="email" placeholder="Enter your Email">
+</div>
+<div class="mypass">
+    <label for="password">Enter New Password</label>
+<input type="password" placeholder="Enter password">
+</div>
+<div class="compass">
+    <label for="password">Confirm New Password</label>
+<input type="password" placeholder="Enter password">
+</div>
+<div class="mysub">
+    <input type="submit" value="SUBMIT">
+    </div>
+   </form> 
+</div>
+</body>
+</html>

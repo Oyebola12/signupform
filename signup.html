@@ -1,0 +1,227 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        *{
+          margin: 0;
+          padding: 0;  
+          box-sizing: border-box;
+        }
+     body{
+        background-color: rgba(214, 171, 117, 0.849);
+        width: 100%;
+     }
+     .container{
+        position: absolute;
+        top: 25%;
+        left: 35%;
+        display: flex;
+        box-shadow: -1px 4px 28px 0px rgba(214, 171, 117, 0.849);
+     }
+     .myname h1{
+            font-size: 30px;
+            font-family: sans-serif;
+            font-weight: 800;
+            color: white;
+            padding-left: 40px;
+            margin-top: 20px;
+        
+        }
+        .myname label{
+            display: block;
+            font-size: 20px;
+            color: rgb(14, 14, 20);
+            padding-left: 20px;
+            margin-top: 20px;      
+        }
+        
+        .myname input{
+            width: 250px;
+            height: 30px;
+            border-radius: 10px;
+            border: none;    
+            margin-left: 20px;
+            margin-bottom: 10px; }
+
+            .myname2 label{
+            display: block;
+            font-size: 20px;
+            color: rgb(14, 14, 20);
+            padding-left: 20px;        
+        }
+        
+        .myname2 input{
+            width: 250px;
+            height: 30px;
+            border-radius: 10px;
+            border: none;   
+            margin-left: 20px;
+            margin-bottom: 10px; }
+
+            .mygen label{
+            display: block;
+            font-size: 20px;
+            color: rgb(14, 14, 20);
+            padding-left: 20px;   
+             
+        }
+            .mygen select{
+            width: 250px;
+            height: 30px;
+            border-radius: 10px;
+            border: none;
+            margin-bottom: 10px;    
+            margin-left: 20px; 
+            }
+            .mydate label{
+            display: block;
+            font-size: 20px;
+            color: rgb(14, 14, 20);
+            padding-left: 20px;
+             
+        }
+        
+        .mydate input{
+            width: 250px;
+            height: 30px;
+            border-radius: 10px;
+            border: none;    
+            margin-left: 20px;
+             }
+
+             .mynum label{
+            display: block;
+            font-size: 20px;
+            color: rgb(14, 14, 20);
+            padding-left: 20px;
+            margin-top: 10px;
+             
+        }
+        
+        .mynum input{
+            width: 250px;
+            height: 30px;
+            border-radius: 10px;
+            border: none;   
+            margin-left: 20px; 
+        }
+        .myemail label{
+            display: block;
+            font-size: 20px;
+            color: rgb(14, 14, 20);
+            padding-left: 20px;
+            margin-top: 10px;
+             
+        }
+        
+        .myemail input{
+            width: 250px;
+            height: 30px;
+            border-radius: 10px;
+            border: none;
+            margin-bottom: 10px;    
+            margin-left: 20px; 
+        }
+        .mypass label{
+            display: block;
+            font-size: 20px;
+            color: rgb(14, 14, 20);
+            padding-left: 20px;
+        }
+        .mypass input{
+            width: 250px;
+            height: 30px;
+            border-radius: 10px;
+            border: none;
+            margin-left: 20px;   
+            margin-bottom: 7px; 
+        }
+        
+        .mysub input{
+            width: 250px;
+            height: 30px;
+            border-radius: 10px;
+            border: none;
+            margin-bottom:0px; 
+            margin-left: 20px; 
+            background: blue;
+            color: white;
+            font-size: 15px;
+            font-weight: 800;
+            font-family: sans-serif;
+            letter-spacing: 2px;
+            margin-top: 20px;
+            cursor: pointer;
+        }
+        .myhome input{
+            width: 100px;
+            height: 30px;
+            border-radius: 10px;
+            border: none;
+            margin-bottom:0px; 
+            margin-left: 100px; 
+            background: rgb(255, 0, 221);
+            color: white;
+            font-size: 12px;
+            font-weight: 800;
+            font-family: sans-serif;
+            margin-top: 20px;
+            cursor: pointer;
+        }
+        
+        
+    </style>
+</head>
+<body>
+    
+    <div class="container"> 
+    <img style="width: 400px;" src="./image/pexels-teddy-yang-2531582.jpg">
+             
+    <form action="index.html">
+        
+        <div class="myname">
+            <h1>SIGN UP</h1>
+            <label for="text">First Name</label>
+        <input type="text" placeholder="Enter First Name">
+        </div>
+        <div class="myname2">
+            <label for="text">Last Name</label>
+        <input type="text" placeholder="Enter Last Name">
+        </div>
+        <div class="mygen">
+            <label for="id">Gender</label>
+        <select name="id=">
+            <option value="">Female</option>
+            <option value="">Male</option>
+        </select>
+    </div>
+        <div class="mydate">
+            <label for="date">D.O.B</label>
+        <input type="date">
+        </div>
+        <div class="mynum"> 
+            <label for="email">Phone No</label>
+        <input type="number" placeholder="Enter your Num">
+        </div>
+    <div class="myemail"> 
+        <label for="email">Email</label>
+<input type="email" placeholder="Enter your Email">
+</div>
+
+<div class="mypass">
+    <label for="password">Password</label>
+<input type="password" placeholder="Enter password">
+</div>
+<div class="mysub">
+    <input type="submit" value="SUBMIT">
+    </div>
+    <div class="myhome">
+        <input type="submit" value="Home page">
+        </div>
+   </form> 
+</div>
+</body>
+</html>
